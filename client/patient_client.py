@@ -13,7 +13,7 @@ INTERVAL = 5  # segundos entre envios
 
 # Métricas e suas faixas normais para simulação
 METRICS = {
-    "heart_rate":       {"unit": "bpm",  "min": 60,   "max": 100},
+    "heart_rate":       {"unit": "bpm",  "min": 130,   "max": 160},
     "spo2":             {"unit": "%",    "min": 95,   "max": 100},
     "systolic_bp":      {"unit": "mmHg", "min": 90,   "max": 120},
     "temperature":      {"unit": "°C",   "min": 36.1, "max": 37.2},
